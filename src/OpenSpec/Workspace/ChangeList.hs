@@ -24,6 +24,7 @@ module OpenSpec.Workspace.ChangeList
 
 import Control.Monad (forM, filterM)
 import Data.List (sortBy)
+import qualified Data.List as List
 import Data.Maybe (catMaybes)
 import Data.Time (defaultTimeLocale, formatTime, UTCTime(..), diffUTCTime, fromGregorian)
 import Data.Ord (comparing, Down(..))
@@ -69,7 +70,7 @@ classifyTask s = case dropWhile (== ' ') s of
 
 -- | Count completed and total tasks inside a `tasks.md` file.
 parseTaskCounts :: String -> (TaskCount, TaskCount)
-parseTaskCounts = foldl' step (0, 0) . lines
+parseTaskCounts = List.foldl' step (0, 0) . lines
   where
     step (done, total) line =
       case classifyTask line of
