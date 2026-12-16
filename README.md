@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/jeremiepas/openspec-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/jeremiepas/openspec-parser/actions/workflows/ci.yml)
 [![Hackage](https://img.shields.io/hackage/v/openspec-parser.svg)](https://hackage.haskell.org/package/openspec-parser)
+[![hackage.avionix](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjeremiepas%2Fopenspec-parser%2Fbadges%2Fhackage-avionix.json)](https://hackage.avionix.space/package/openspec-parser)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Read an OpenSpec workspace: changes, tasks, requirements and delta specs.
